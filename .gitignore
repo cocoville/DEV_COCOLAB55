@@ -1,0 +1,28 @@
+# Python virtual environment directories
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secret and environment configuration files
+.env
+.env.*
+
+# Local databases and generated data files
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+
+# Visual Studio Code local settings
+.vscode/
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
